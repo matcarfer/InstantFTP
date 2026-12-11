@@ -2,54 +2,54 @@
 
 <h1 align="center">InstantFTP</h1>
 
-<h2 align="center"><a href="https://github.com/matcarfer/InstantFTP/releases/download/v1.3.1/InstantFTP-v1.3.1.exe">⬇ Descargar EXE</a></h2>
+<h2 align="center"><a href="https://github.com/matcarfer/InstantFTP/releases/download/v1.3.1/InstantFTP-v1.3.1.exe">⬇ Download EXE</a></h2>
 
 <p align="center">
-  <b>Español</b> · <a href="README.en.md">English</a><br><br>
+  <b>English</b> · <a href="README.es.md">Español</a><br><br>
   <a href="https://cafecito.app/matcarfer">☕ Cafecito</a> · <a href="https://link.mercadopago.com.ar/matcarfer">💙 Mercado Pago</a> · <a href="https://ko-fi.com/matcarfer">☕ Ko-fi</a> · <a href="https://www.patreon.com/matcarfer">❤ Patreon</a> · <a href="https://github.com/sponsors/matcarfer">💖 GitHub Sponsors</a><br><br>
-Servidor FTP portable, súper rápido y liviano (56 KB), sin interfaz gráfica. Código abierto.<br>
-<b>Compatible con Windows 98 SE a 11.</b>
+Portable FTP server, super fast and lightweight (56 KB), no GUI. Open source.<br>
+<b>Compatible with Windows 98 SE to 11.</b>
 </p>
 
 <p align="center">
-  <img src="docs/ventana-v1.3.1.png" width="80%" alt="InstantFTP">
+  <img src="docs/window-v1.3.1.png" width="80%" alt="InstantFTP">
 </p>
 
-**Cómo se usa:** copialo en una carpeta y hacé doble clic. Esa carpeta queda compartida hasta que cerrás la ventana.
+**How to use:** copy it into a folder and double-click it. That folder is shared until you close the window.
 
-> Por defecto, cualquiera en tu red puede leer y escribir. Para protegerla, usá `-g` o `-u`.
+> By default, anyone on your network can read and write. To protect it, use `-g` or `-u`.
 
-<details><summary>Opciones</summary>
+<details><summary>Options</summary>
 
-| Opción | Qué hace |
+| Option | What it does |
 |---|---|
-| `-g` o `-r` | Solo lectura |
-| `-u usuario:clave` | Pide usuario y clave |
-| `-p puerto` | Puerto (21, o 2100 si está ocupado) |
-| `-tp p-p2` | Rango de puertos pasivos |
-| `-ha ip` / `-b ip` | IP pública / IP local |
-| `-t seg` / `-m n` | Inactividad (300) / máximo de clientes (20) |
-| `-a` · `-nolog` · `-lang es` | Archivos ocultos · sin log · idioma |
-| `carpeta` | Comparte otra carpeta |
+| `-g` or `-r` | Read only |
+| `-u user:pass` | Ask for user and password |
+| `-p port` | Port (21, or 2100 if busy) |
+| `-tp p-p2` | Passive port range |
+| `-ha ip` / `-b ip` | Public IP / local IP |
+| `-t sec` / `-m n` | Idle timeout (300) / max clients (20) |
+| `-a` · `-nolog` · `-lang en` | Hidden files · no log · language |
+| `folder` | Share another folder |
 
 </details>
 
-<details><summary>Si Windows o el antivirus avisa</summary>
+<details><summary>If Windows or the antivirus warns you</summary>
 
-No está firmado. Elegí **Más información → Ejecutar de todas formas**. Algunos antivirus lo marcan por ser un .exe muy chico. El código está acá: podés revisarlo y compilarlo vos.
+It is not code-signed. Choose **More info → Run anyway**. Some antivirus engines flag it because it is a very small .exe. The source code is here: you can review it and build it yourself.
 
 </details>
 
-<details><summary>Compilar desde el código</summary>
+<details><summary>Build from source</summary>
 
-Rust `#![no_std]`, sin dependencias, para un target i586 propio (sin SSE): por eso anda en Windows 98.
+Rust `#![no_std]`, no dependencies, for a custom i586 target (no SSE): that is why it runs on Windows 98.
 
 ```sh
 sudo apt install gcc-mingw-w64-i686   # Linux / WSL
 sh build.sh                           # -> target/i586-win9x-windows-gnu/release/InstantFTP.exe
 ```
 
-En Windows: MSYS2 con `mingw-w64-i686-gcc` en el PATH y `build.bat`.
+On Windows: MSYS2 with `mingw-w64-i686-gcc` in PATH, then `build.bat`.
 
 Tests:
 
@@ -58,14 +58,14 @@ cargo test
 cargo build && python3 tests/e2e.py target/debug/InstantFTP
 ```
 
-Cómo está hecho: [ARCHITECTURE.es.md](ARCHITECTURE.es.md). Reglas para colaborar (personas e IA): [AGENTS.md](AGENTS.md). El CI de GitHub compila y prueba cada cambio, y publica la release cuando sube la versión.
+How it is built: [ARCHITECTURE.md](ARCHITECTURE.md). Contributing rules (people and AI): [AGENTS.md](AGENTS.md). GitHub CI builds and tests every change, and publishes the release when the version goes up.
 
 </details>
 
 <p align="center">
-  <a href="https://github.com/matcarfer/biblioteca">📚 Biblioteca de software</a>
+  <a href="https://github.com/matcarfer/biblioteca">📚 Software library</a>
 </p>
 
 ---
 
-<sub>Por <b>Matías Ferrero</b> (<a href="https://github.com/matcarfer">matcarfer</a>). Software libre: <a href="LICENSE">GPL-3.0-or-later</a> (<a href="LICENSE.en">texto oficial</a>). Se ofrece tal cual, sin garantía; usalo bajo tu responsabilidad. Las donaciones son voluntarias.</sub>
+<sub>By <b>Matías Ferrero</b> (<a href="https://github.com/matcarfer">matcarfer</a>). Free software: <a href="LICENSE.en">GPL-3.0-or-later</a> (<a href="LICENSE">Spanish summary</a>). Provided as is, without warranty; use at your own risk. Donations are voluntary.</sub>

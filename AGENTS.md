@@ -57,7 +57,7 @@ CI builds and tests `InstantFTP.exe` on every push. On `main`, when Cargo.toml
 has a version that has no release yet, CI publishes release `v<version>` in this
 same repo with the .exe named `InstantFTP-v<major>.<minor>.exe` (hyphen, never
 underscore; keep the patch number if not 0) and its SHA-256 in the notes.
-After that: update the download link in README.md and README.en.md, delete the
+After that: update the download link in README.md and README.es.md, delete the
 previous release (only the latest one is kept) and update the row in
 matcarfer/biblioteca if the description changed.
 
